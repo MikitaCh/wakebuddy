@@ -21,6 +21,10 @@
 
 ## Blog
 
+- [Levantarse a las 5 de la mañana: ¿es bueno o malo?](https://wakebuddy.app/es/blog/levantarse-a-las-5-de-la-manana/) (Español): Levantarse a las 5 de la mañana puede ser bueno o malo: depende de a qué hora te acuestas y de tu cronotipo. Qué dice la ciencia y cómo probarlo sin agotarte.
+- [Morgens müde, abends wach: Was dahintersteckt und was hilft](https://wakebuddy.app/de/blog/morgens-muede-abends-wach/) (Deutsch): Morgens kommst du kaum hoch, abends bist du hellwach? Warum deine innere Uhr nachgeht, was Licht damit zu tun hat und wie du sie in drei Wochen vorstellst.
+- [寝起きの頭痛はなぜ起こる？　原因と対策、受診の目安](https://wakebuddy.app/ja/blog/neoki-zutsu/) (日本語): 朝起きると頭が痛いのはなぜ？　睡眠不足や寝すぎ、片頭痛、睡眠時無呼吸症候群、カフェインやお酒など、寝起きの頭痛のよくある原因と今日からできる対策、すぐに受診すべきサインをまとめました。
+- [Sleep Inertia: Why You Feel So Groggy After Waking (and How to Shake It Off)](https://wakebuddy.app/blog/sleep-inertia/): What sleep inertia is, why the first minutes after waking can be worse than an all-nighter, how long it lasts, and what actually helps you clear the fog faster.
 - [¿Es malo tomar café nada más levantarse? Lo que dice la ciencia](https://wakebuddy.app/es/blog/cafe-nada-mas-levantarse/) (Español): ¿Hay que esperar 90 minutos para tomar café al despertar? Qué dicen los estudios sobre el cortisol, el café en ayunas y cuánta cafeína es segura según la EFSA.
 - [How Long to Wait to Drink Coffee After Waking Up? The 90-Minute Rule](https://wakebuddy.app/blog/how-long-to-wait-to-drink-coffee-after-waking-up/): Do you need to wait 90 minutes for coffee after waking up? What cortisol and adenosine research really shows, when timing matters, and how much is safe.
 - [Kaffee direkt nach dem Aufstehen: schlecht wegen Cortisol? Der Check](https://wakebuddy.app/de/blog/kaffee-nach-dem-aufstehen/) (Deutsch): Kaffee erst 90 Minuten nach dem Aufstehen? Was die Forschung zu Cortisol, Adenosin, Abnehmen und Fettverbrennung zeigt und wie viel Koffein laut EFSA okay ist.
