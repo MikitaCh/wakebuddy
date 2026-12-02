@@ -21,6 +21,10 @@
 
 ## Blog
 
+- [Cómo despertarte sin despertar a tu pareja: alarma que solo vibra](https://wakebuddy.app/es/blog/como-despertarse-sin-despertar-a-tu-pareja/) (Español): Cómo poner en el iPhone una alarma que solo vibre, por qué el modo En reposo la deja muda y cómo usar el Apple Watch para levantarte sin despertar a nadie.
+- [How to Wake Up Without Waking Your Partner (iPhone Silent Alarm)](https://wakebuddy.app/blog/how-to-wake-up-without-waking-your-partner/): Set a vibrate-only alarm on iPhone or a silent Apple Watch alarm, avoid the StandBy trap that mutes the buzz, and test it before the first early morning.
+- [家族を起こさずに起きる方法　iPhoneのアラームをバイブのみにする設定](https://wakebuddy.app/ja/blog/kazoku-wo-okosanai-alarm/) (日本語): iPhoneのアラームをバイブのみにする設定、スタンバイ中に振動しなくなる落とし穴、音を出さずに手首で起こすApple Watchの設定を、Appleの公式情報をもとにまとめました。
+- [Aufstehen, ohne den Partner zu wecken: iPhone-Wecker nur mit Vibration](https://wakebuddy.app/de/blog/wecker-ohne-partner-zu-wecken/) (Deutsch): So stellst du den iPhone-Wecker auf nur Vibration, warum Standby ihn stumm macht, wie die Apple Watch lautlos weckt und was Vibrationswecker taugen.
 - [Levantarse a las 5 de la mañana: ¿es bueno o malo?](https://wakebuddy.app/es/blog/levantarse-a-las-5-de-la-manana/) (Español): Levantarse a las 5 de la mañana puede ser bueno o malo: depende de a qué hora te acuestas y de tu cronotipo. Qué dice la ciencia y cómo probarlo sin agotarte.
 - [Morgens müde, abends wach: Was dahintersteckt und was hilft](https://wakebuddy.app/de/blog/morgens-muede-abends-wach/) (Deutsch): Morgens kommst du kaum hoch, abends bist du hellwach? Warum deine innere Uhr nachgeht, was Licht damit zu tun hat und wie du sie in drei Wochen vorstellst.
 - [寝起きの頭痛はなぜ起こる？　原因と対策、受診の目安](https://wakebuddy.app/ja/blog/neoki-zutsu/) (日本語): 朝起きると頭が痛いのはなぜ？　睡眠不足や寝すぎ、片頭痛、睡眠時無呼吸症候群、カフェインやお酒など、寝起きの頭痛のよくある原因と今日からできる対策、すぐに受診すべきサインをまとめました。
