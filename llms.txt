@@ -22,7 +22,11 @@
 ## Blog
 
 - [The Best Room Temperature for Sleeping (and Should the Heat Stay On?)](https://wakebuddy.app/blog/best-room-temperature-for-sleeping/): The best room temperature for sleeping, what health agencies and studies actually say, and whether to leave the heat on overnight in winter.
+- [Does Your Alarm Go Off on Do Not Disturb? iPhone Focus, Explained](https://wakebuddy.app/blog/does-alarm-go-off-on-do-not-disturb/): Yes. iPhone Clock alarms ring with Do Not Disturb, Sleep Focus or any other Focus on. Here's why some alarms still stay quiet at night, and a 2-minute test.
+- [Fokus Schlafen am iPhone: Klingelt der Wecker trotzdem?](https://wakebuddy.app/de/blog/fokus-schlafen-wecker/) (Deutsch): Ja: Der iPhone-Wecker klingelt im Fokus „Schlafen“, bei „Nicht stören“ und in jedem anderen Fokus. Warum er trotzdem mal still bleibt und wie du es prüfst.
 - [冬の寝室は何度がいい？　暖房はつけっぱなしで寝ても大丈夫か](https://wakebuddy.app/ja/blog/fuyu-shinshitsu-ondo/) (日本語): 冬の寝室の温度と、暖房をつけっぱなしにするかタイマーにするかを、厚生労働省の睡眠ガイドと研究から解説。眠りには寝床の暖かさ、体には朝の寒さ対策が大切です。
+- [¿Suena la alarma del iPhone en modo No molestar o en Descanso?](https://wakebuddy.app/es/blog/modo-no-molestar-alarma-iphone/) (Español): Sí: la alarma del iPhone suena con No molestar, con el modo Descanso y con cualquier modo de concentración. Por qué a veces no suena y cómo comprobarlo hoy.
+- [おやすみモードでもアラームは鳴る？　iPhoneの集中モード「睡眠」との違いも解説](https://wakebuddy.app/ja/blog/oyasumi-mode-alarm/) (日本語): iPhoneの時計アプリのアラームは、おやすみモードでも集中モード「睡眠」でも鳴ります。それでも鳴らなかったときに確かめたい4つのポイントと、2分でできる確認方法をまとめました。
 - [Schlafzimmer-Temperatur im Winter: Wie warm sollte es nachts sein?](https://wakebuddy.app/de/blog/schlafzimmer-temperatur/) (Deutsch): Ideale Schlafzimmer-Temperatur im Winter: was gesund.bund.de, Umweltbundesamt und Verbraucherzentrale raten, plus Luftfeuchtigkeit, Lüften und Heizung nachts.
 - [Temperatura ideal para dormir: ¿calefacción encendida o apagada?](https://wakebuddy.app/es/blog/temperatura-ideal-para-dormir/) (Español): Qué temperatura conviene en el dormitorio por la noche, si dejar la calefacción encendida o apagarla, y qué cambia en verano con el aire acondicionado.
 - [アラームを声で止めるには？　Pixel・iPhoneの設定と、声でしか止まらない目覚まし](https://wakebuddy.app/ja/blog/alarm-koe-de-tomeru/) (日本語): Pixelは「OK Google」→「停止して」でアラームを止められます。iPhoneのSiriで止める方法は、Appleの公式ページに見つかりませんでした。設定と確認点を解説します。
