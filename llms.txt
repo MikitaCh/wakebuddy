@@ -21,7 +21,11 @@
 
 ## Blog
 
+- [iOS 26 Alarm: Snooze Button, Slide to Stop and How to Change Them](https://wakebuddy.app/blog/ios-26-alarm-snooze-button/): iOS 26 made the alarm's Snooze and Stop buttons huge; iOS 26.1 turned Stop into a slider. How to stop an alarm now, get the button back or remove Snooze.
+- [Wecker ausschalten unter iOS 26: Regler, Schlummern, Stopp-Taste](https://wakebuddy.app/de/blog/ios-26-wecker-ausschalten/) (Deutsch): Seit iOS 26.1 stoppst du den iPhone-Wecker per Schieberegler, Schlummern bleibt ein Tipp. So schaltest du ihn aus und holst die Stopp-Taste zurück.
+- [iOS 26のiPhoneアラームの止め方　スライドで停止・スヌーズの変更点](https://wakebuddy.app/ja/blog/ios26-alarm-tomekata/) (日本語): iOS 26.1以降、iPhoneのアラームはスライドしないと止まりません。止め方、タップで止めるボタンに戻す設定、スヌーズをなくす方法をまとめました。
 - [¿Por qué recuerdo mis sueños unas noches y otras no?](https://wakebuddy.app/es/blog/por-que-recuerdo-mis-suenos/) (Español): Recuerdas lo que soñaste si te despiertas en plena fase REM o justo después. Por qué unas noches sí y otras no, si es dormir mal y cómo recordar más sueños.
+- [Posponer la alarma en iOS 26: cómo quitarlo y cómo detenerla](https://wakebuddy.app/es/blog/posponer-alarma-ios-26/) (Español): En iOS 26, Posponer y Detener son dos botones enormes y desde iOS 26.1 hay que deslizar para detener. Cómo quitar Posponer y recuperar el botón Detener.
 - [Warum erinnere ich mich an meine Träume – und manchmal gar nicht?](https://wakebuddy.app/de/blog/warum-erinnere-ich-mich-an-meine-traeume/) (Deutsch): Ob du dich an Träume erinnerst, hängt davon ab, wann du aufwachst. Warum es plötzlich mehr werden, was das über deinen Schlaf sagt und wie du sie dir merkst.
 - [Why Do I Remember My Dreams Some Nights and Not Others?](https://wakebuddy.app/blog/why-do-i-remember-my-dreams/): You remember dreams when you wake during or right after REM sleep and stay awake long enough. Why some nights stick, what it says about your sleep, and tips.
 - [夢を覚えているのは眠りが浅いから？　覚えている人といない人の違い](https://wakebuddy.app/ja/blog/yume-wo-oboeteiru/) (日本語): 夢を覚えている＝眠りが浅い、とは限りません。夢を覚えている理由、覚えている人といない人の違い、睡眠の質の本当の目安、夢を思い出すコツをまとめました。
