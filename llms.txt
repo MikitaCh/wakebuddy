@@ -21,6 +21,10 @@
 
 ## Blog
 
+- [Cómo poner una alarma en el iPhone para un día concreto](https://wakebuddy.app/es/blog/alarma-iphone-dia-concreto/) (Español): La app Reloj del iPhone no deja elegir fecha. La solución: un recordatorio urgente (iOS 26.2 o posterior), que suena como alarma ese día, incluso en Silencio.
+- [How to Set an Alarm for a Specific Date on iPhone](https://wakebuddy.app/blog/how-to-set-an-alarm-for-a-specific-date-on-iphone/): The iPhone Clock app has no date field. Use an urgent reminder instead (iOS 26.2+): it rings an alarm on your chosen date, even in Silent mode.
+- [iPhoneのアラームを日付指定で鳴らす方法](https://wakebuddy.app/ja/blog/iphone-alarm-hizuke-shitei/) (日本語): iPhoneの時計アプリでは日付を指定できません。iOS 26.2以降なら、リマインダーの「緊急」で指定した日時にアラームを鳴らせます。消音モードでも作動します。
+- [iPhone-Wecker für ein bestimmtes Datum stellen: So geht's](https://wakebuddy.app/de/blog/iphone-wecker-bestimmtes-datum/) (Deutsch): In der Uhr-App gibt es kein Datum. Die Lösung ist eine dringende Erinnerung ab iOS 26.2: Sie klingelt am gewählten Tag als Alarm, auch im Stummmodus.
 - [iOS 26 Alarm: Snooze Button, Slide to Stop and How to Change Them](https://wakebuddy.app/blog/ios-26-alarm-snooze-button/): iOS 26 made the alarm's Snooze and Stop buttons huge; iOS 26.1 turned Stop into a slider. How to stop an alarm now, get the button back or remove Snooze.
 - [Wecker ausschalten unter iOS 26: Regler, Schlummern, Stopp-Taste](https://wakebuddy.app/de/blog/ios-26-wecker-ausschalten/) (Deutsch): Seit iOS 26.1 stoppst du den iPhone-Wecker per Schieberegler, Schlummern bleibt ein Tipp. So schaltest du ihn aus und holst die Stopp-Taste zurück.
 - [iOS 26のiPhoneアラームの止め方　スライドで停止・スヌーズの変更点](https://wakebuddy.app/ja/blog/ios26-alarm-tomekata/) (日本語): iOS 26.1以降、iPhoneのアラームはスライドしないと止まりません。止め方、タップで止めるボタンに戻す設定、スヌーズをなくす方法をまとめました。
