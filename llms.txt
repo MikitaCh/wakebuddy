@@ -16,8 +16,19 @@
 - [WakeBuddy (日本語)](https://wakebuddy.app/ja/)
 - [WakeBuddy (Español)](https://wakebuddy.app/es/)
 - [WakeBuddy (Deutsch)](https://wakebuddy.app/de/)
+- [Free sleep tools](https://wakebuddy.app/tools/): sleep, nap, caffeine cutoff, sleep hours, sleep debt, jet lag and wake-up-earlier calculators (English)
 - [Support](https://wakebuddy.app/support/): troubleshooting and contact
 - [Privacy Policy](https://wakebuddy.app/privacy.html)
+
+## Free tools
+
+- [Sleep Calculator: What Time to Go to Bed or Wake Up](https://wakebuddy.app/tools/sleep-calculator/): Free sleep calculator: enter your wake-up time to see when to go to bed, or your bedtime to see when to set the alarm. By age, in sleep cycles, with sources.
+- [Nap Calculator: When to Set the Alarm for a Power Nap](https://wakebuddy.app/tools/nap-calculator/): Free nap calculator: pick a 10-minute, 20-minute or full-cycle nap and see exactly when to set your alarm, including the time it takes you to fall asleep.
+- [Caffeine Cutoff Calculator: When to Stop Coffee Before Bed](https://wakebuddy.app/tools/caffeine-cutoff-calculator/): Enter your bedtime to see when to have your last coffee, based on a 2023 meta-analysis, and how much caffeine may still be in your body at bedtime.
+- [How Many Hours Did I Sleep? Sleep Hours Calculator](https://wakebuddy.app/tools/sleep-hours-calculator/): Enter your bedtime and wake-up time to see how many hours you slept, minus time to fall asleep and time awake, checked against what your age needs.
+- [Sleep Debt Calculator: Your Sleep Debt This Week](https://wakebuddy.app/tools/sleep-debt-calculator/): Enter how many hours you slept each night this week and your target to see your sleep debt, your nightly average and which nights fell short.
+- [Jet Lag Calculator: Alarm Plan and Recovery Time](https://wakebuddy.app/tools/jet-lag-calculator/): Free jet lag calculator: a day-by-day alarm and bedtime plan for the days before your flight, and an estimate of how long adjusting may take (CDC).
+- [Wake Up Earlier Calculator: A Step-by-Step Alarm Plan](https://wakebuddy.app/tools/wake-up-earlier-calculator/): Plan a gradual shift to an earlier wake-up time: enter your current and goal times to get a daily alarm and bedtime schedule you can add to your calendar.
 
 ## Blog
 
