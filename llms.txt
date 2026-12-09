@@ -21,6 +21,10 @@
 
 ## Blog
 
+- [Does Sleep Help a Cold Go Away Faster? What the Research Shows](https://wakebuddy.app/blog/does-sleep-help-a-cold/): Short sleep is linked to catching more colds, but no study shows extra sleep cures one faster. What the research says, sick-day sleep tips and red flags.
+- [¿Dormir ayuda a curar el resfriado? El sueño y las defensas](https://wakebuddy.app/es/blog/dormir-ayuda-a-curar-el-resfriado/) (Español): Dormir poco se asocia a pillar más resfriados, pero ningún estudio demuestra que dormir más lo cure antes. Qué dice la ciencia, gripe y cuándo ir al médico.
+- [風邪は寝て治すのが正解？　睡眠不足と免疫力の関係](https://wakebuddy.app/ja/blog/kaze-nete-naosu/) (日本語): 「風邪は寝て治す」は半分正解。睡眠不足の人ほど風邪をひきやすいという研究はある一方、たくさん寝れば早く治るとは証明されていません。研究と厚生労働省の受診の目安をまとめました。
+- [Hilft viel Schlafen bei Erkältung? Was Schlaf fürs Immunsystem tut](https://wakebuddy.app/de/blog/viel-schlafen-bei-erkaeltung/) (Deutsch): Wer wenig schläft, erkältet sich in Studien leichter. Ob viel Schlaf eine Erkältung abkürzt, ist aber nicht belegt. Was die Forschung zeigt und wann zum Arzt.
 - [¿Por qué apago la alarma inconscientemente? Causas y qué hacer](https://wakebuddy.app/es/blog/apago-la-alarma-inconscientemente/) (Español): Si apagas la alarma dormido y no lo recuerdas, suele ser cosa del cerebro medio dormido. A veces la culpa es de Posponer o del Apple Watch. Cómo saberlo.
 - [Cómo despertarse temprano sin sentirse cansado](https://wakebuddy.app/es/blog/como-despertarse-temprano/) (Español): Por qué madrugar te deja agotado y un plan de dos semanas para despertarte temprano con energía, también si te acostaste tarde o es invierno.
 - [Why Is It So Hard to Wake Up in Winter? (And What Actually Helps)](https://wakebuddy.app/blog/hard-to-wake-up-in-winter/): Why winter mornings feel so much harder, what dark mornings do to your body clock, how to tell the winter blues from SAD, and what actually helps you get up.
