@@ -32,9 +32,13 @@
 
 ## Blog
 
+- [Does Your Alarm Go Off on Airplane Mode? What Can Still Stop It](https://wakebuddy.app/blog/does-alarm-go-off-on-airplane-mode/): Yes, iPhone alarms ring on Airplane Mode and in Low Power Mode. What can still stop one on a trip: a dead battery, the time zone after landing, volume.
 - [Does Sleep Help a Cold Go Away Faster? What the Research Shows](https://wakebuddy.app/blog/does-sleep-help-a-cold/): Short sleep is linked to catching more colds, but no study shows extra sleep cures one faster. What the research says, sick-day sleep tips and red flags.
 - [¿Dormir ayuda a curar el resfriado? El sueño y las defensas](https://wakebuddy.app/es/blog/dormir-ayuda-a-curar-el-resfriado/) (Español): Dormir poco se asocia a pillar más resfriados, pero ningún estudio demuestra que dormir más lo cure antes. Qué dice la ciencia, gripe y cuándo ir al médico.
 - [風邪は寝て治すのが正解？　睡眠不足と免疫力の関係](https://wakebuddy.app/ja/blog/kaze-nete-naosu/) (日本語): 「風邪は寝て治す」は半分正解。睡眠不足の人ほど風邪をひきやすいという研究はある一方、たくさん寝れば早く治るとは証明されていません。研究と厚生労働省の受診の目安をまとめました。
+- [アラームは機内モードでも鳴る？　鳴らない本当の原因と低電力モード](https://wakebuddy.app/ja/blog/kinai-mode-alarm/) (日本語): iPhoneのアラームは機内モードでも低電力モードでも鳴ります。鳴らなくなる本当の原因は、電源切れ、時差、音量です。旅行前の確認方法もまとめました。
+- [Klingelt der Wecker im Flugmodus? Ja – und was ihn wirklich stoppt](https://wakebuddy.app/de/blog/klingelt-der-wecker-im-flugmodus/) (Deutsch): Ja, der iPhone-Wecker klingelt im Flugmodus und im Stromsparmodus. Stumm bleibt er aus anderen Gründen: leerer Akku, falsche Zeitzone, zu leise.
+- [¿Suena la alarma en modo avión? Sí, y esto es lo que sí la para](https://wakebuddy.app/es/blog/suena-la-alarma-en-modo-avion/) (Español): Sí: la alarma del iPhone suena en modo avión y en modo de bajo consumo. Lo que de verdad la deja muda es otra cosa: batería, hora local, volumen.
 - [Hilft viel Schlafen bei Erkältung? Was Schlaf fürs Immunsystem tut](https://wakebuddy.app/de/blog/viel-schlafen-bei-erkaeltung/) (Deutsch): Wer wenig schläft, erkältet sich in Studien leichter. Ob viel Schlaf eine Erkältung abkürzt, ist aber nicht belegt. Was die Forschung zeigt und wann zum Arzt.
 - [¿Por qué apago la alarma inconscientemente? Causas y qué hacer](https://wakebuddy.app/es/blog/apago-la-alarma-inconscientemente/) (Español): Si apagas la alarma dormido y no lo recuerdas, suele ser cosa del cerebro medio dormido. A veces la culpa es de Posponer o del Apple Watch. Cómo saberlo.
 - [Cómo despertarse temprano sin sentirse cansado](https://wakebuddy.app/es/blog/como-despertarse-temprano/) (Español): Por qué madrugar te deja agotado y un plan de dos semanas para despertarte temprano con energía, también si te acostaste tarde o es invierno.
