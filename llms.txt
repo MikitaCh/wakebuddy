@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Im Winter immer müde? Ursachen und was wirklich hilft](https://wakebuddy.app/de/blog/im-winter-immer-muede/) (Deutsch): Warum du im Winter ständig müde bist: wenig Tageslicht, mehr Melatonin, Winterblues. Was Vitamin D (nicht) kann, was wirklich hilft und wann es zum Arzt geht.
+- [Inercia del sueño: por qué te despiertas aturdido y cómo pasarla antes](https://wakebuddy.app/es/blog/inercia-del-sueno/) (Español): La inercia del sueño es el aturdimiento de los primeros minutos tras despertar, también después de la siesta. Cuánto dura, qué la empeora y qué ayuda de verdad.
+- [目覚ましが聞こえないのはなぜ？　起きられない原因と対策](https://wakebuddy.app/ja/blog/mezamashi-kikoenai/) (日本語): 目覚ましが鳴っても聞こえない、気づかずに寝続けてしまう。その原因は、睡眠不足や深い眠り、遅れた体内時計、アラーム音の種類、お酒などかもしれません。研究をもとに、今夜からできる対策をまとめました。
+- [Is It Bad to Set Multiple Alarms?](https://wakebuddy.app/blog/multiple-alarms/): Setting five alarms to wake up? What research says about multiple alarms and snoozing, why it can leave you groggier, and how to switch to one alarm you trust.
 - [Does Your Alarm Go Off on Airplane Mode? What Can Still Stop It](https://wakebuddy.app/blog/does-alarm-go-off-on-airplane-mode/): Yes, iPhone alarms ring on Airplane Mode and in Low Power Mode. What can still stop one on a trip: a dead battery, the time zone after landing, volume.
 - [Does Sleep Help a Cold Go Away Faster? What the Research Shows](https://wakebuddy.app/blog/does-sleep-help-a-cold/): Short sleep is linked to catching more colds, but no study shows extra sleep cures one faster. What the research says, sick-day sleep tips and red flags.
 - [¿Dormir ayuda a curar el resfriado? El sueño y las defensas](https://wakebuddy.app/es/blog/dormir-ayuda-a-curar-el-resfriado/) (Español): Dormir poco se asocia a pillar más resfriados, pero ningún estudio demuestra que dormir más lo cure antes. Qué dice la ciencia, gripe y cuándo ir al médico.
