@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [カフェインは寝る何時間前まで？　コーヒーは何時までなら大丈夫か](https://wakebuddy.app/ja/blog/caffeine-neru-mae-nanjikan/) (日本語): コーヒー1杯なら寝る約9時間前まで、量が多いときは午前中に。研究と厚生労働省の睡眠ガイドをもとに、就寝時刻から逆算した「最後の1杯」の時刻と、お茶やエナジードリンクの注意点をまとめました。
+- [¿Cuántas horas antes de dormir se puede tomar café?](https://wakebuddy.app/es/blog/cuantas-horas-antes-de-dormir-tomar-cafe/) (Español): Un café normal, unas 9 horas antes de dormir; uno muy cargado o una bebida energética, por la mañana. Qué dicen los estudios y qué pasa con el descafeinado.
+- [How Long Before Bed Should You Stop Caffeine?](https://wakebuddy.app/blog/how-long-before-bed-should-you-stop-caffeine/): For a regular cup of coffee, stop about 9 hours before bed; for big doses, stop by midmorning. What the sleep studies show and where holiday caffeine hides.
+- [Koffein vor dem Schlafen: Wie lange vorher kein Kaffee mehr?](https://wakebuddy.app/de/blog/koffein-vor-dem-schlafen/) (Deutsch): Für eine normale Tasse Kaffee rund 9 Stunden vor dem Schlafen, starke Dosen nur vormittags. Was Studien zeigen und was in Entkoffeiniertem steckt.
 - [Im Winter immer müde? Ursachen und was wirklich hilft](https://wakebuddy.app/de/blog/im-winter-immer-muede/) (Deutsch): Warum du im Winter ständig müde bist: wenig Tageslicht, mehr Melatonin, Winterblues. Was Vitamin D (nicht) kann, was wirklich hilft und wann es zum Arzt geht.
 - [Inercia del sueño: por qué te despiertas aturdido y cómo pasarla antes](https://wakebuddy.app/es/blog/inercia-del-sueno/) (Español): La inercia del sueño es el aturdimiento de los primeros minutos tras despertar, también después de la siesta. Cuánto dura, qué la empeora y qué ayuda de verdad.
 - [Llamada despertador: opciones gratis y de pago, y por qué fallan](https://wakebuddy.app/es/blog/llamada-despertador/) (Español): Cómo conseguir una llamada despertador: hotel, servicios automáticos, una persona o un amigo. Por qué no suena en el iPhone y cómo hacer que entre.
