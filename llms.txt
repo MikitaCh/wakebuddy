@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Can You Hear Your Alarm With Earplugs In?](https://wakebuddy.app/blog/can-you-hear-alarm-with-earplugs/): No study I could find tests phone alarms with earplugs, so don't count on it. What NRR numbers mean, a 2-minute test, vibration backups and smoke alarms.
+- [Dormir con tapones: ¿es malo? ¿Y la alarma por la mañana?](https://wakebuddy.app/es/blog/dormir-con-tapones/) (Español): ¿Es malo dormir con tapones en los oídos? Qué pasa con la cera, cuándo ir al médico y cómo comprobar si oyes la alarma con ellos puestos.
+- [耳栓をしてもアラームは聞こえる？　寝坊しないための対策](https://wakebuddy.app/ja/blog/mimisen-alarm/) (日本語): 耳栓をしたままアラームで起きられるかは、試してみないとわかりません。遮音値の意味、前夜の試し方、振動の使い方、耳あかの注意点と火災警報器の確認まで。
+- [Mit Ohrstöpseln schlafen: Hörst du den Wecker noch?](https://wakebuddy.app/de/blog/ohrstoepsel-wecker-hoeren/) (Deutsch): Hörst du den Wecker mit Ohrstöpseln? Verlass dich nicht darauf. Was der SNR-Wert bedeutet, wie du testest und was gegen Verschlafen hilft.
 - [Alarmy-Alternative fürs iPhone: Kosten, Datenschutz, Gratis-Apps](https://wakebuddy.app/de/blog/alarmy-alternative-iphone/) (Deutsch): Was Alarmy kostet, was gratis bleibt und was die App laut App Store an Daten erfasst. Dazu kostenlose Alternativen fürs iPhone, die dich auch aufstehen lassen.
 - [Alarmy Alternative for iPhone: Free Options, Honestly Compared](https://wakebuddy.app/blog/alarmy-alternative/): Looking for an Alarmy alternative on iPhone? What Alarmy's free version includes, what Premium costs, and free apps that also make you prove you're awake.
 - [¿Alarmy es gratis? Qué incluye, cuánto cuesta y alternativas](https://wakebuddy.app/es/blog/alarmy-es-gratis/) (Español): Alarmy se descarga gratis, pero tiene anuncios y un Premium de pago. Qué incluye la versión gratuita, precios en euros en el App Store y alternativas.
