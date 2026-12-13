@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Hablar dormido: por qué pasa y cuándo conviene consultar](https://wakebuddy.app/es/blog/hablar-dormido/) (Español): Hablar dormido se llama somniloquia y casi siempre es inofensivo. Por qué pasa, por qué no te acuerdas y qué señales indican que toca ir al médico.
+- [Im Schlaf reden: Ursachen und wann es harmlos ist](https://wakebuddy.app/de/blog/im-schlaf-reden/) (Deutsch): Im Schlaf reden ist meist harmlos und kommt in Familien gehäuft vor. Woher es kommt, warum du dich nicht erinnerst und wann du es abklären lassen solltest.
+- [寝言の原因は？　大人の寝言が多いときに知っておきたいこと](https://wakebuddy.app/ja/blog/negoto-genin/) (日本語): 大人の寝言はよくあることで、多くは心配いりません。寝言の原因、覚えていない理由、「寝言に返事」の言い伝え、叫ぶ・暴れるときに受診を考える目安をまとめました。
+- [Why Do I Talk in My Sleep? Causes, and When to Worry](https://wakebuddy.app/blog/why-do-i-talk-in-my-sleep/): Sleep talking is common and usually harmless. Why it happens, why you don't remember it, what makes it worse, and the red flags that mean see a doctor.
 - [Alarma graciosa para despertar: ideas y cómo ponerla en el iPhone](https://wakebuddy.app/es/blog/alarma-graciosa-para-despertar/) (Español): Ideas de alarma graciosa para despertar, cómo ponerla gratis en el iPhone, qué pasa con los audios de Goku o Jarvis y por qué la gracia se gasta.
 - [Can You Hear Your Alarm With Earplugs In?](https://wakebuddy.app/blog/can-you-hear-alarm-with-earplugs/): No study I could find tests phone alarms with earplugs, so don't count on it. What NRR numbers mean, a 2-minute test, vibration backups and smoke alarms.
 - [Dormir con tapones: ¿es malo? ¿Y la alarma por la mañana?](https://wakebuddy.app/es/blog/dormir-con-tapones/) (Español): ¿Es malo dormir con tapones en los oídos? Qué pasa con la cera, cuándo ir al médico y cómo comprobar si oyes la alarma con ellos puestos.
