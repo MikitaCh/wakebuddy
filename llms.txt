@@ -32,9 +32,13 @@
 
 ## Blog
 
+- [Does Your Alarm Go Off on a Call? FaceTime, WhatsApp and Sleep Calls](https://wakebuddy.app/blog/does-alarm-go-off-on-a-call/): Yes, an iPhone alarm still goes off during a phone, FaceTime or app call, but it may sound quieter. What to check tonight if you fall asleep on a call.
 - [Hablar dormido: por qué pasa y cuándo conviene consultar](https://wakebuddy.app/es/blog/hablar-dormido/) (Español): Hablar dormido se llama somniloquia y casi siempre es inofensivo. Por qué pasa, por qué no te acuerdas y qué señales indican que toca ir al médico.
 - [Im Schlaf reden: Ursachen und wann es harmlos ist](https://wakebuddy.app/de/blog/im-schlaf-reden/) (Deutsch): Im Schlaf reden ist meist harmlos und kommt in Familien gehäuft vor. Woher es kommt, warum du dich nicht erinnerst und wann du es abklären lassen solltest.
+- [Klingelt der Wecker beim Telefonieren? iPhone, FaceTime und WhatsApp](https://wakebuddy.app/de/blog/klingelt-der-wecker-beim-telefonieren/) (Deutsch): Ja, der iPhone-Wecker klingelt auch während eines Anrufs, bei FaceTime und WhatsApp, oft aber leiser. Hört man ihn am anderen Ende? Und was hilft?
 - [寝言の原因は？　大人の寝言が多いときに知っておきたいこと](https://wakebuddy.app/ja/blog/negoto-genin/) (日本語): 大人の寝言はよくあることで、多くは心配いりません。寝言の原因、覚えていない理由、「寝言に返事」の言い伝え、叫ぶ・暴れるときに受診を考える目安をまとめました。
+- [寝落ち通話でアラームは鳴る？　音が小さい理由と相手への聞こえ方](https://wakebuddy.app/ja/blog/neochi-tsuwa-alarm/) (日本語): iPhoneのアラームは通話中も鳴りますが、音が小さく感じることがあります。寝落ち通話の前に確認したい音量設定、相手に聞こえるか、2分テストのやり方をまとめました。
+- [¿Suena la alarma si estoy en llamada? WhatsApp, Instagram y FaceTime](https://wakebuddy.app/es/blog/suena-la-alarma-si-estoy-en-llamada/) (Español): Sí: la alarma del iPhone suena aunque estés en una llamada de WhatsApp, Instagram o FaceTime, pero puede sonar más bajo. Qué revisar si duermes en llamada.
 - [Why Do I Talk in My Sleep? Causes, and When to Worry](https://wakebuddy.app/blog/why-do-i-talk-in-my-sleep/): Sleep talking is common and usually harmless. Why it happens, why you don't remember it, what makes it worse, and the red flags that mean see a doctor.
 - [Alarma graciosa para despertar: ideas y cómo ponerla en el iPhone](https://wakebuddy.app/es/blog/alarma-graciosa-para-despertar/) (Español): Ideas de alarma graciosa para despertar, cómo ponerla gratis en el iPhone, qué pasa con los audios de Goku o Jarvis y por qué la gracia se gasta.
 - [Can You Hear Your Alarm With Earplugs In?](https://wakebuddy.app/blog/can-you-hear-alarm-with-earplugs/): No study I could find tests phone alarms with earplugs, so don't count on it. What NRR numbers mean, a 2-minute test, vibration backups and smoke alarms.
