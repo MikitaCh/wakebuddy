@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Welcher Weckton weckt am besten? Was die Schlafforschung sagt](https://wakebuddy.app/de/blog/bester-weckton/) (Deutsch): Tiefe Töne, Melodien oder Stimmen: welcher Weckton laut Schlafforschung am besten weckt und wie du den Wecker-Ton am iPhone änderst und lauter stellst.
+- [How to Wake Up a Heavy Sleeper (Partner, Teen or Roommate)](https://wakebuddy.app/blog/how-to-wake-up-a-heavy-sleeper/): How to wake up a heavy sleeper who ignores alarms: what research says works, how to wake a teen, how to reach them by phone, and when it's an emergency.
+- [¿Cuál es el mejor tono de alarma para despertarse?](https://wakebuddy.app/es/blog/mejor-tono-de-alarma/) (Español): Qué tono de alarma despierta mejor según la ciencia del sueño: graves frente a agudos, melodías frente a pitidos y voces, y cómo cambiar el sonido de la alarma en el iPhone.
+- [目覚ましの音はどれがいい？　起きやすいアラーム音の選び方](https://wakebuddy.app/ja/blog/mezamashi-oto-osusume/) (日本語): 目覚ましの音は、高い電子音より低い音、無機質な音よりメロディや声のほうが目覚めやすいことが研究でわかっています。起きやすいアラーム音の選び方と、iPhoneでアラーム音を変える方法をまとめました。
 - [iPhoneのアラームはイヤホンで鳴る？　本体からも鳴るので周りに聞こえます](https://wakebuddy.app/ja/blog/alarm-earphone-naru/) (日本語): iPhoneの時計アプリのアラームは、イヤホンやAirPodsをつないでいても本体スピーカーから鳴ります。イヤホンだけで鳴らす設定はなく、周りに聞かせたくないなら振動かApple Watchを。
 - [Does Your iPhone Alarm Go Off With Headphones In?](https://wakebuddy.app/blog/does-alarm-go-off-with-headphones-in/): Yes. Apple says a Clock alarm plays through the iPhone speaker and your headphones at once, AirPods included. What it means at night and how to keep it quiet.
 - [Does Night Shift Help You Sleep? What the Studies Found](https://wakebuddy.app/blog/does-night-shift-help-you-sleep/): Does iPhone Night Shift help you sleep? The BYU study found no difference. What the research says, how to set Night Shift up, and what works better.
