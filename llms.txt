@@ -32,8 +32,12 @@
 
 ## Blog
 
+- [Alarm That Gradually Gets Louder on iPhone: What Works in iOS 27](https://wakebuddy.app/blog/alarm-that-gradually-gets-louder-iphone/): The iPhone Clock app has no fade-in setting in iOS 27. Four ways to get an alarm that starts quiet and gets louder, and what research says about gentle alarms.
+- [Alarma progresiva o gradual en iPhone: cómo hacer que suba poco a poco](https://wakebuddy.app/es/blog/alarma-progresiva-iphone/) (Español): El iPhone no trae una alarma progresiva en iOS 27. Cuatro formas de tener una alarma gradual que empiece bajito y suba, y qué dice la ciencia de despertar así.
 - [Cómo dormir de día si trabajas de noche](https://wakebuddy.app/es/blog/como-dormir-de-dia-si-trabajo-de-noche/) (Español): Cómo dormir de día si trabajas de noche: a qué hora acostarte, cuántas horas dormir, cómo oscurecer el dormitorio y por qué volver a casa es lo más peligroso.
 - [How to Sleep After a Night Shift (Including Holiday Shifts)](https://wakebuddy.app/blog/how-to-sleep-after-night-shift/): How to sleep after a night shift: what CDC/NIOSH and sleep doctors advise on darkness, caffeine, the drive home, naps, and switching back to days after nights.
+- [iPhoneのアラームを徐々に大きくする方法　だんだん大きくなる設定はある？](https://wakebuddy.app/ja/blog/iphone-alarm-dandan-ookiku/) (日本語): iOS 27の「時計」には、アラームを徐々に大きくする設定はありません。小さく鳴り始めてだんだん大きくなるアラームを作る4つの方法と、研究でわかっていることをまとめました。
+- [Ansteigender Weckton am iPhone: Wecker langsam lauter werden lassen](https://wakebuddy.app/de/blog/iphone-wecker-langsam-lauter/) (Deutsch): Einen ansteigenden Weckton hat die Uhr-App in iOS 27 nicht. Vier Wege, wie dein iPhone-Wecker leise anfängt und lauter wird, und was die Forschung sagt.
 - [Nach der Nachtschicht schlafen: So klappt der Tagschlaf](https://wakebuddy.app/de/blog/nach-nachtschicht-schlafen/) (Deutsch): Nach der Nachtschicht direkt ins Bett oder wach bleiben? Wie lange du schlafen solltest, was gegen Licht und Lärm hilft und wie du wieder normal schläfst.
 - [夜勤明けに眠れないときの寝方　昼にぐっすり眠るためのコツ](https://wakebuddy.app/ja/blog/yakin-ake-nemurenai/) (日本語): 夜勤明けに眠れないのは体内時計のせい。帰宅後すぐ暗い部屋で寝るコツ、夜勤前の仮眠、週1〜2回の夜勤向けの過ごし方、帰りの運転の注意点を厚労省の睡眠ガイドなどをもとにまとめました。
 - [Welcher Weckton weckt am besten? Was die Schlafforschung sagt](https://wakebuddy.app/de/blog/bester-weckton/) (Deutsch): Tiefe Töne, Melodien oder Stimmen: welcher Weckton laut Schlafforschung am besten weckt und wie du den Wecker-Ton am iPhone änderst und lauter stellst.
