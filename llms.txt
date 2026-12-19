@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Cómo quitar el jet lag rápido (y cómo evitarlo)](https://wakebuddy.app/es/blog/como-quitar-el-jet-lag/) (Español): Cómo quitar el jet lag tras volar a Latinoamérica y volver: por qué la vuelta a España cuesta más, cuándo buscar la luz, cuántos días dura, siesta y café.
+- [How to Get Over Jet Lag Fast (Flying East vs. West)](https://wakebuddy.app/blog/how-to-get-over-jet-lag/): How to get over jet lag fast: why flying east is harder, when to seek and avoid light, the one-day-per-time-zone rule, naps, caffeine and getting back home.
+- [Jetlag vermeiden: Was nach USA- und Asienflügen wirklich hilft](https://wakebuddy.app/de/blog/jetlag-vermeiden/) (Deutsch): Jetlag vermeiden nach USA- und Asienflügen: warum der Flug nach Osten härter ist, wann Tageslicht hilft und wann es schadet, wie lange Jetlag dauert.
+- [時差ボケの治し方　ハワイ・アメリカ・ヨーロッパ別の対策](https://wakebuddy.app/ja/blog/jisaboke-naoshikata/) (日本語): 時差ボケは東向き（ハワイ・アメリカ）のほうがつらく、治るまでの目安は1時間の時差につき約1日。光を浴びる時間・避ける時間、仮眠とカフェインのコツを行き先別にまとめました。
 - [Alarm That Gradually Gets Louder on iPhone: What Works in iOS 27](https://wakebuddy.app/blog/alarm-that-gradually-gets-louder-iphone/): The iPhone Clock app has no fade-in setting in iOS 27. Four ways to get an alarm that starts quiet and gets louder, and what research says about gentle alarms.
 - [Alarma progresiva o gradual en iPhone: cómo hacer que suba poco a poco](https://wakebuddy.app/es/blog/alarma-progresiva-iphone/) (Español): El iPhone no trae una alarma progresiva en iOS 27. Cuatro formas de tener una alarma gradual que empiece bajito y suba, y qué dice la ciencia de despertar así.
 - [Cómo dormir de día si trabajas de noche](https://wakebuddy.app/es/blog/como-dormir-de-dia-si-trabajo-de-noche/) (Español): Cómo dormir de día si trabajas de noche: a qué hora acostarte, cuántas horas dormir, cómo oscurecer el dormitorio y por qué volver a casa es lo más peligroso.
