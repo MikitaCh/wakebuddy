@@ -32,10 +32,14 @@
 
 ## Blog
 
+- [Cómo levantarse a las 4 de la mañana si entras a trabajar a las 6](https://wakebuddy.app/es/blog/como-levantarse-a-las-4-de-la-manana/) (Español): Si entras a trabajar a las 6 y te levantas a las 4: a qué hora acostarte, por qué cuesta tanto, cómo adaptar el reloj interno y qué hacer los días libres.
 - [電気をつけて寝ると太る？　豆電球でも睡眠の質は下がるのか](https://wakebuddy.app/ja/blog/denki-tsukete-neru/) (日本語): 電気をつけて寝ると太るのか、豆電球なら大丈夫か。奈良の高齢者研究や米国の4万人調査、厚生労働省の睡眠ガイドから、わかっていることと寝室の暗さの工夫をまとめました。
 - [¿Es malo dormir con la luz encendida? Lo que dicen los estudios](https://wakebuddy.app/es/blog/dormir-con-la-luz-encendida/) (Español): Dormir con la luz o la tele encendida hace el sueño más ligero y se asocia a más peso y diabetes. Qué dicen los estudios y qué hacer con las luces de Navidad.
+- [How to Wake Up at 4 a.m. for Work (and Still Get Enough Sleep)](https://wakebuddy.app/blog/how-to-wake-up-at-4am/): Have to wake up at 4 a.m. for work? What time to go to bed, what an early shift does to your body clock, how to shift earlier, and signs it isn't working.
 - [Is It Bad to Sleep With the Lights On? (Christmas Lights Too)](https://wakebuddy.app/blog/is-it-bad-to-sleep-with-the-lights-on/): Sleeping with the light or TV on is linked to a faster heart rate and weight gain. What studies show, plus night lights and Christmas lights.
 - [Mit Licht schlafen: Wie ungesund ist das wirklich?](https://wakebuddy.app/de/blog/mit-licht-schlafen/) (Deutsch): Mit Licht schlafen macht den Schlaf flacher und hängt mit Gewichtszunahme zusammen. Was Studien zeigen, ob rotes Licht hilft und was zur Lichterkette gilt.
+- [Um 4 Uhr aufstehen: Wann schlafen gehen und wie die Frühschicht klappt](https://wakebuddy.app/de/blog/um-4-uhr-aufstehen/) (Deutsch): Um 4 Uhr aufstehen für die Frühschicht: wann du schlafen gehen solltest, ob das ungesund ist, warum du trotzdem müde bist und wie sich die innere Uhr umstellt.
+- [4時起きなら何時に寝る？　早番の日の就寝時刻と起きるコツ](https://wakebuddy.app/ja/blog/yoji-oki-nanji-ni-neru/) (日本語): 4時起きなら、6時間眠るには22時、7時間なら21時までに眠りにつく必要があります。早番で起きれない理由と、体内時計を早めるコツをまとめました。
 - [Alarma militar para despertar: toque de diana y sargento en el iPhone](https://wakebuddy.app/es/blog/alarma-militar-para-despertar/) (Español): Cómo poner una alarma militar para despertar en el iPhone sin descargar audios dudosos: el toque de diana, tu propio sargento y por qué gritar no basta.
 - [Bundeswehr-Weckruf als Wecker: Was dahintersteckt und wie es geht](https://wakebuddy.app/de/blog/bundeswehr-weckruf/) (Deutsch): Bundeswehr-Weckruf als Wecker: wann Rekruten geweckt werden, wie du einen Kasernen-Weckton legal aufs iPhone bekommst und warum Brüllen nicht reicht.
 - [Cómo quitar el jet lag rápido (y cómo evitarlo)](https://wakebuddy.app/es/blog/como-quitar-el-jet-lag/) (Español): Cómo quitar el jet lag tras volar a Latinoamérica y volver: por qué la vuelta a España cuesta más, cuándo buscar la luz, cuántos días dura, siesta y café.
