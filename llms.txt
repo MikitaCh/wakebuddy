@@ -32,10 +32,14 @@
 
 ## Blog
 
+- [Alarm Anxiety: Why Your Alarm Scares You Awake and What Helps](https://wakebuddy.app/blog/alarm-anxiety/): Why your alarm scares you awake or makes your stomach drop even at noon, what the research says about the jolt and the dread, and what actually helps.
+- [アラームは心臓に悪い？　目覚ましの音で動悸がするときに知っておきたいこと](https://wakebuddy.app/ja/blog/alarm-shinzou-ni-warui/) (日本語): アラームで飛び起きて動悸がするのは驚いたときの反射です。心臓への影響について研究でわかっていること、優しいアラーム音への変え方、受診の目安をまとめました。
+- [Alarma suave en el iPhone: cómo despertarte sin sobresaltos](https://wakebuddy.app/es/blog/alarma-suave-iphone/) (Español): Si la alarma del iPhone te despierta con el corazón a mil, así eliges un tono suave, una canción o tu propia voz, y bajas aparte su volumen en iOS 27.
 - [Ducha antes de dormir: ¿caliente o fría, y cuánto antes?](https://wakebuddy.app/es/blog/ducha-antes-de-dormir/) (Español): Para dormir mejor, ducha caliente (40-42,5 °C) entre 1 y 2 horas antes de acostarte. Qué dicen los estudios, qué pasa con la fría y cuándo tener cuidado.
 - [Duschen vor dem Schlafen: Warm oder kalt – und wann?](https://wakebuddy.app/de/blog/duschen-vor-dem-schlafen/) (Deutsch): Warm duschen 1 bis 2 Stunden vor dem Schlafen hängt mit schnellerem Einschlafen zusammen. Was Studien zeigen, was kaltes Wasser bringt und wann Vorsicht gilt.
 - [Hot Shower Before Bed: When to Take It for Better Sleep](https://wakebuddy.app/blog/hot-shower-before-bed/): A hot shower or bath 1–2 hours before bed can help you fall asleep faster. The best timing, water temperature, cold showers, and winter safety for older adults.
 - [お風呂は寝る何時間前がいい？　入浴と睡眠の質の関係](https://wakebuddy.app/ja/blog/ofuro-neru-mae-nanjikan/) (日本語): お風呂は寝る1〜2時間前、40℃前後のお湯に10〜15分が目安。厚生労働省の睡眠ガイドと研究からわかるタイミングと、冬のヒートショック対策をまとめました。
+- [Der Wecker erschreckt mich jeden Morgen: Warum, und was hilft](https://wakebuddy.app/de/blog/wecker-erschreckt-mich/) (Deutsch): Der Wecker lässt dich jeden Morgen hochschrecken? Was hinter dem Schreck steckt, wie du am iPhone einen sanften Weckton einstellst und wann du zum Arzt musst.
 - [Cómo levantarse a las 4 de la mañana si entras a trabajar a las 6](https://wakebuddy.app/es/blog/como-levantarse-a-las-4-de-la-manana/) (Español): Si entras a trabajar a las 6 y te levantas a las 4: a qué hora acostarte, por qué cuesta tanto, cómo adaptar el reloj interno y qué hacer los días libres.
 - [電気をつけて寝ると太る？　豆電球でも睡眠の質は下がるのか](https://wakebuddy.app/ja/blog/denki-tsukete-neru/) (日本語): 電気をつけて寝ると太るのか、豆電球なら大丈夫か。奈良の高齢者研究や米国の4万人調査、厚生労働省の睡眠ガイドから、わかっていることと寝室の暗さの工夫をまとめました。
 - [¿Es malo dormir con la luz encendida? Lo que dicen los estudios](https://wakebuddy.app/es/blog/dormir-con-la-luz-encendida/) (Español): Dormir con la luz o la tele encendida hace el sueño más ligero y se asocia a más peso y diabetes. Qué dicen los estudios y qué hacer con las luces de Navidad.
