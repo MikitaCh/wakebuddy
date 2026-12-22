@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Ciclos de sueño: cuánto duran y a qué hora despertarte](https://wakebuddy.app/es/blog/ciclos-de-sueno/) (Español): Un ciclo de sueño dura unos 80 a 100 minutos, no exactamente 90. Cómo funciona la calculadora de ciclos, una tabla de horas para despertarte y sus límites.
+- [Schlafzyklus: Dauer, Rechner und die beste Zeit zum Aufwachen](https://wakebuddy.app/de/blog/schlafzyklus/) (Deutsch): Ein Schlafzyklus dauert etwa 80 bis 100 Minuten, nicht bei allen genau 90. Wie ein Schlafzyklus-Rechner funktioniert, eine Tabelle und seine Grenzen.
+- [Sleep Cycle Calculator: The Best Time to Wake Up (and Its Limits)](https://wakebuddy.app/blog/sleep-cycle-calculator/): How a sleep cycle calculator works, why the 90-minute sleep cycle is only an average, and a wake-up time table you can use, with honest caveats.
+- [睡眠サイクルは90分とは限らない　計算の仕方と起きる時間の目安](https://wakebuddy.app/ja/blog/suimin-cycle/) (日本語): 睡眠サイクルは平均約90分ですが、80〜100分ほどの幅と個人差があります。睡眠サイクルの計算方法、起きる時間の早見表、計算どおりにいかない理由をまとめました。
 - [Alarm Anxiety: Why Your Alarm Scares You Awake and What Helps](https://wakebuddy.app/blog/alarm-anxiety/): Why your alarm scares you awake or makes your stomach drop even at noon, what the research says about the jolt and the dread, and what actually helps.
 - [アラームは心臓に悪い？　目覚ましの音で動悸がするときに知っておきたいこと](https://wakebuddy.app/ja/blog/alarm-shinzou-ni-warui/) (日本語): アラームで飛び起きて動悸がするのは驚いたときの反射です。心臓への影響について研究でわかっていること、優しいアラーム音への変え方、受診の目安をまとめました。
 - [Alarma suave en el iPhone: cómo despertarte sin sobresaltos](https://wakebuddy.app/es/blog/alarma-suave-iphone/) (Español): Si la alarma del iPhone te despierta con el corazón a mil, así eliges un tono suave, una canción o tu propia voz, y bajas aparte su volumen en iOS 27.
