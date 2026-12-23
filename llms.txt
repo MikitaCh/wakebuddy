@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Schlecht schlafen in fremden Betten: Der First-Night-Effekt erklärt](https://wakebuddy.app/de/blog/in-fremden-betten-schlecht-schlafen/) (Deutsch): Im Gästebett der Eltern oder im Hotel kein Auge zu? Das ist der First-Night-Effekt. Was dahintersteckt, was die Forschung zeigt und was hilft.
+- [枕が変わると眠れないのはなぜ？　旅行先・帰省先でよく眠るコツ](https://wakebuddy.app/ja/blog/makura-ga-kawaru-to-nemurenai/) (日本語): 枕が変わると眠れないのは「第一夜効果」と呼ばれる現象です。脳の片側が見張り役になるという説も含め、研究でわかったことと、帰省や旅行で眠るコツをまとめました。
+- [¿Por qué no puedo dormir fuera de casa? El efecto de la primera noche](https://wakebuddy.app/es/blog/no-puedo-dormir-fuera-de-casa/) (Español): Si en casa de tus padres o en un hotel no pegas ojo, es el efecto de la primera noche: parte del cerebro se queda de guardia. Qué dice la ciencia y qué ayuda.
+- [Why Can't I Sleep in a New Place? The First-Night Effect](https://wakebuddy.app/blog/why-cant-i-sleep-in-a-new-place/): Can't sleep at your relatives' or in a hotel? It's the first-night effect: part of your brain stays on guard. What research shows and what helps.
 - [Alarma muy fuerte para despertar: el tono más alto del iPhone](https://wakebuddy.app/es/blog/alarma-fuerte-para-despertar/) (Español): Medimos los 78 tonos del iPhone: el más fuerte es «Bocina de coche viejo». Cómo subir al máximo el volumen de la alarma en iOS 27 y qué pasa con los mp3.
 - [爆音アラームにするには？　iPhoneで一番うるさいアラーム音を測ってみた](https://wakebuddy.app/ja/blog/bakuon-alarm/) (日本語): iPhoneの着信音78種類の音の大きさを測ると、一番うるさいのは「クラクション」でした。爆音アプリの限界と、iOS 27で音量を最大にする方法も解説します。
 - [Ciclos de sueño: cuánto duran y a qué hora despertarte](https://wakebuddy.app/es/blog/ciclos-de-sueno/) (Español): Un ciclo de sueño dura unos 80 a 100 minutos, no exactamente 90. Cómo funciona la calculadora de ciclos, una tabla de horas para despertarte y sus límites.
