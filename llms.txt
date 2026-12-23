@@ -32,7 +32,11 @@
 
 ## Blog
 
+- [Alarma del iPhone y cambio de hora: ¿se ajusta sola?](https://wakebuddy.app/es/blog/alarma-iphone-cambio-de-hora/) (Español): El reloj del iPhone se adapta solo al cambio de hora, pero Apple no explica qué hace la alarma. Próximas fechas, una prueba de 3 minutos y qué hacer si viajas.
 - [Schlecht schlafen in fremden Betten: Der First-Night-Effekt erklärt](https://wakebuddy.app/de/blog/in-fremden-betten-schlecht-schlafen/) (Deutsch): Im Gästebett der Eltern oder im Hotel kein Auge zu? Das ist der First-Night-Effekt. Was dahintersteckt, was die Forschung zeigt und was hilft.
+- [iPhoneのアラームは海外で何時に鳴る？　時差と自動設定、現地時間でかける方法](https://wakebuddy.app/ja/blog/iphone-alarm-kaigai-jisa/) (日本語): iPhoneの時計は海外で自動的に現地時間になりますが、アラームの動きはAppleが説明していません。出発前の3分テストと、現地時間でアラームをかける方法をまとめました。
+- [iPhone Alarm and Time Zones: Will It Ring at 7:00 Where You Land?](https://wakebuddy.app/blog/iphone-alarm-time-zone/): Your iPhone switches to local time on its own, but Apple doesn't say what alarms do. A 3-minute test, the other-time-zone workaround and DST dates.
+- [iPhone-Wecker und Zeitumstellung: Stellt er sich automatisch um?](https://wakebuddy.app/de/blog/iphone-wecker-zeitumstellung/) (Deutsch): Die iPhone-Uhr stellt sich automatisch auf Sommer- und Winterzeit um. Was der Wecker macht, sagt Apple nicht. Termine 2027, ein 3-Minuten-Test, Reisetipps.
 - [枕が変わると眠れないのはなぜ？　旅行先・帰省先でよく眠るコツ](https://wakebuddy.app/ja/blog/makura-ga-kawaru-to-nemurenai/) (日本語): 枕が変わると眠れないのは「第一夜効果」と呼ばれる現象です。脳の片側が見張り役になるという説も含め、研究でわかったことと、帰省や旅行で眠るコツをまとめました。
 - [¿Por qué no puedo dormir fuera de casa? El efecto de la primera noche](https://wakebuddy.app/es/blog/no-puedo-dormir-fuera-de-casa/) (Español): Si en casa de tus padres o en un hotel no pegas ojo, es el efecto de la primera noche: parte del cerebro se queda de guardia. Qué dice la ciencia y qué ayuda.
 - [Why Can't I Sleep in a New Place? The First-Night Effect](https://wakebuddy.app/blog/why-cant-i-sleep-in-a-new-place/): Can't sleep at your relatives' or in a hotel? It's the first-night effect: part of your brain stays on guard. What research shows and what helps.
