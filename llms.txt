@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [¿Cuántas horas hay que dormir? Lo recomendado según la edad](https://wakebuddy.app/es/blog/cuantas-horas-hay-que-dormir/) (Español): Un adulto necesita dormir de 7 a 9 horas, un adolescente de 8 a 10 y un niño de 6 a 12 años de 9 a 12. Tabla por edades y cómo saber si duermes bastante.
+- [How Much Sleep Do I Need? Hours by Age, and How to Tell](https://wakebuddy.app/blog/how-much-sleep-do-i-need/): Adults need 7 or more hours of sleep a night, teens 8 to 10 and kids 9 to 12. A by-age table, how to tell if you get enough, and when to see a doctor.
+- [何時間寝ればいい？　大人・子ども・高齢者の睡眠時間の目安](https://wakebuddy.app/ja/blog/nanjikan-nereba-ii/) (日本語): 厚生労働省の睡眠ガイドでは、大人は6時間以上が目安、小学生は9〜12時間、中高生は8〜10時間。高齢者は寝床にいる時間を8時間未満に。年代別の目安と最低ラインを解説します。
+- [Wie viel Schlaf braucht man? Empfehlungen nach Alter](https://wakebuddy.app/de/blog/wie-viel-schlaf-braucht-man/) (Deutsch): Erwachsene brauchen meist 7 bis 9 Stunden Schlaf, Jugendliche 8 bis 10. Wie viel Schlaf man mindestens braucht, Tabelle nach Alter und was RKI-Daten zeigen.
 - [Alarma del iPhone y cambio de hora: ¿se ajusta sola?](https://wakebuddy.app/es/blog/alarma-iphone-cambio-de-hora/) (Español): El reloj del iPhone se adapta solo al cambio de hora, pero Apple no explica qué hace la alarma. Próximas fechas, una prueba de 3 minutos y qué hacer si viajas.
 - [Schlecht schlafen in fremden Betten: Der First-Night-Effekt erklärt](https://wakebuddy.app/de/blog/in-fremden-betten-schlecht-schlafen/) (Deutsch): Im Gästebett der Eltern oder im Hotel kein Auge zu? Das ist der First-Night-Effekt. Was dahintersteckt, was die Forschung zeigt und was hilft.
 - [iPhoneのアラームは海外で何時に鳴る？　時差と自動設定、現地時間でかける方法](https://wakebuddy.app/ja/blog/iphone-alarm-kaigai-jisa/) (日本語): iPhoneの時計は海外で自動的に現地時間になりますが、アラームの動きはAppleが説明していません。出発前の3分テストと、現地時間でアラームをかける方法をまとめました。
