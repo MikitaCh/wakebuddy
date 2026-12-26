@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Besser aufstehen im Winter: der Plan für kalte Morgen](https://wakebuddy.app/de/blog/besser-aufstehen-im-winter/) (Deutsch): Besser aufstehen im Winter: Heizung per Zeitprogramm vor dem Wecker, Kleidung griffbereit, Wecker außer Reichweite und ein fester Ablauf für die ersten Minuten.
+- [Cómo levantarse de la cama cuando hace frío: plan para el invierno](https://wakebuddy.app/es/blog/como-levantarse-de-la-cama-cuando-hace-frio/) (Español): Cómo salir de la cama cuando hace frío: calefacción programada antes de la alarma, la bata a mano, el despertador lejos y un plan para los dos primeros minutos.
+- [冬の朝、布団から出られない！　寒い朝に布団から出る方法](https://wakebuddy.app/ja/blog/futon-kara-derarenai-fuyu/) (日本語): 冬の朝に布団から出られないのは、布団の中と部屋の温度差が大きいから。暖房のタイマー、着るものを枕元に、スマホは遠くに、起きてから2分の段取りをまとめました。
+- [How to Get Out of Bed When It's Cold: A Plan for Winter Mornings](https://wakebuddy.app/blog/how-to-get-out-of-bed-when-its-cold/): How to get out of bed when it's cold: warm the room before the alarm, lay out clothes the night before, put the alarm by the door, and follow a two-minute plan.
 - [How to Use iPhone StandBy as a Bedside Clock (Night Mode Included)](https://wakebuddy.app/blog/how-to-use-standby-mode-at-night/): Turn on StandBy, switch on the red Night Mode and see which iPhones stay on all night, per Apple's iOS 26 and 27 guides. Plus the alarm vibration catch.
 - [Modo StandBy del iPhone: cómo usarlo como reloj de mesilla](https://wakebuddy.app/es/blog/modo-standby-iphone/) (Español): Cómo activar el modo StandBy (En reposo) del iPhone, si funciona sin cargar, qué modelos lo dejan encendido toda la noche y por qué la alarma no vibra.
 - [iPhoneのスタンバイモードを置き時計にする方法　赤いナイトモードも解説](https://wakebuddy.app/ja/blog/standby-mode-tokei/) (日本語): iPhoneのスタンバイモードで時計を表示する手順、時計の種類の変え方、赤くなるナイトモード、常時表示できる機種をAppleのiOS 26・27ガイドで確認。アラームが振動しない点にも注意。
