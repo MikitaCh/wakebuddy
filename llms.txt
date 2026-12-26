@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [How to Use iPhone StandBy as a Bedside Clock (Night Mode Included)](https://wakebuddy.app/blog/how-to-use-standby-mode-at-night/): Turn on StandBy, switch on the red Night Mode and see which iPhones stay on all night, per Apple's iOS 26 and 27 guides. Plus the alarm vibration catch.
+- [Modo StandBy del iPhone: cómo usarlo como reloj de mesilla](https://wakebuddy.app/es/blog/modo-standby-iphone/) (Español): Cómo activar el modo StandBy (En reposo) del iPhone, si funciona sin cargar, qué modelos lo dejan encendido toda la noche y por qué la alarma no vibra.
+- [iPhoneのスタンバイモードを置き時計にする方法　赤いナイトモードも解説](https://wakebuddy.app/ja/blog/standby-mode-tokei/) (日本語): iPhoneのスタンバイモードで時計を表示する手順、時計の種類の変え方、赤くなるナイトモード、常時表示できる機種をAppleのiOS 26・27ガイドで確認。アラームが振動しない点にも注意。
+- [Standby-Modus am iPhone: als Nachttischuhr einrichten](https://wakebuddy.app/de/blog/standby-modus-iphone/) (Deutsch): Standby am iPhone einstellen, Nachtmodus, ausschalten, ohne Laden: die Schritte aus Apples Anleitung für iOS 26 und 27 und warum der Wecker nicht vibriert.
 - [Cómo poner una alarma en el iPhone (guía para tu iPhone nuevo)](https://wakebuddy.app/es/blog/como-poner-una-alarma-en-el-iphone/) (Español): Abre Reloj, toca Alarmas y el botón Añadir, elige la hora y toca OK. Pasos para iOS 26 y 27: repetir, sonido, tiempo de posponer, volumen, Salud y En reposo.
 - [昼寝から起きれない、寝すぎてだるい……原因と対策、その夜の過ごし方](https://wakebuddy.app/ja/blog/hirune-okirenai/) (日本語): 昼寝から起きれない、寝すぎてだるいのは、長い昼寝で深い眠りから目覚めるため。起きるための準備、起きてから10分の過ごし方、寝すぎた日の夜の対処法をまとめました。
 - [How to Set an Alarm on iPhone: A Quick Guide for Your New iPhone](https://wakebuddy.app/blog/how-to-set-an-alarm-on-iphone/): Open Clock, tap Alarms, tap the Add button, set the time, tap Done. iOS 26 and 27 steps for repeat, sound, snooze length, Siri, volume, sleep and StandBy.
