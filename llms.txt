@@ -32,9 +32,13 @@
 
 ## Blog
 
+- [Alarma motivadora: audios, música y frases que sí te levantan](https://wakebuddy.app/es/blog/alarma-motivadora/) (Español): Alarma motivadora en el iPhone: qué pasa con los audios descargados, cómo usar música o tu propia voz y cómo escribir una frase que siga funcionando.
 - [Alcohol y sueño: ¿una copa ayuda a dormir?](https://wakebuddy.app/es/blog/alcohol-y-sueno/) (Español): El alcohol te duerme antes, pero rompe la segunda mitad de la noche y recorta el REM. Qué pasa con el sueño profundo, la apnea y cómo cuidarte en fiestas.
 - [Alkohol zum Einschlafen: Warum das Glas Wein den Schlaf stört](https://wakebuddy.app/de/blog/alkohol-zum-einschlafen/) (Deutsch): Alkohol lässt dich schneller einschlafen, stört aber die zweite Nachthälfte, den REM-Schlaf und das Herz. Warum du nachts schwitzt und wann du Hilfe holst.
 - [Does Alcohol Help You Sleep? Why You Wake Up After Drinking](https://wakebuddy.app/blog/does-alcohol-help-you-sleep/): Alcohol helps you fall asleep faster, then breaks up the second half of the night and cuts REM sleep. Why you wake up at 3 a.m. after drinking, and what helps.
+- [目覚ましにしたい名言　出典のはっきりした朝の言葉と、自分の声で録るコツ](https://wakebuddy.app/ja/blog/mezamashi-meigen/) (日本語): 目覚ましにしたい朝の名言を出典つきで紹介。名言アラームがすぐ慣れてしまう理由と、自分の声で「次にやること」を録るコツも解説します。
+- [Motivational Alarm Clock: How to Wake Up to Words That Work](https://wakebuddy.app/blog/motivational-alarm/): Motivational alarm sounds, apps or your own voice? What's legal on iPhone, why the speech clip wears off, and how to write a wake-up line that lasts.
+- [Motivierender Wecker: Was ein Satz um 6:30 Uhr leisten kann](https://wakebuddy.app/de/blog/motivierender-wecker/) (Deutsch): Motivierender Wecker ohne Kalenderspruch: warum Motivations-Sounds nach zwei Wochen verpuffen, was rechtlich geht und wie ein Weck-Satz klingen sollte.
 - [寝酒は睡眠の質を下げる？　お酒を飲んだ夜に目が覚める理由](https://wakebuddy.app/ja/blog/nezake-suimin/) (日本語): 寝酒は寝つきをよくしても、夜の後半の眠りを浅くし、中途覚醒を増やします。厚生労働省の睡眠ガイドと研究をもとに、忘年会シーズンの飲み方と、寝酒がやめられないときの相談先をまとめました。
 - [Alarm Clock vs Phone: Which Should Wake You Up?](https://wakebuddy.app/blog/alarm-clock-vs-phone/): An honest alarm clock vs phone comparison: what can fail silently, what you can switch off asleep, what pulls you into a screen, and who should switch.
 - [¿Despertador o móvil? Cuál te despierta mejor y cuándo cambiar](https://wakebuddy.app/es/blog/despertador-o-movil/) (Español): Despertador o móvil: qué puede fallarte sin avisar, cuál apagas dormido, cuál te engancha a la pantalla y quién debería sacar el móvil del dormitorio.
