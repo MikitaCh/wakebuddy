@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [Alcohol y sueño: ¿una copa ayuda a dormir?](https://wakebuddy.app/es/blog/alcohol-y-sueno/) (Español): El alcohol te duerme antes, pero rompe la segunda mitad de la noche y recorta el REM. Qué pasa con el sueño profundo, la apnea y cómo cuidarte en fiestas.
+- [Alkohol zum Einschlafen: Warum das Glas Wein den Schlaf stört](https://wakebuddy.app/de/blog/alkohol-zum-einschlafen/) (Deutsch): Alkohol lässt dich schneller einschlafen, stört aber die zweite Nachthälfte, den REM-Schlaf und das Herz. Warum du nachts schwitzt und wann du Hilfe holst.
+- [Does Alcohol Help You Sleep? Why You Wake Up After Drinking](https://wakebuddy.app/blog/does-alcohol-help-you-sleep/): Alcohol helps you fall asleep faster, then breaks up the second half of the night and cuts REM sleep. Why you wake up at 3 a.m. after drinking, and what helps.
+- [寝酒は睡眠の質を下げる？　お酒を飲んだ夜に目が覚める理由](https://wakebuddy.app/ja/blog/nezake-suimin/) (日本語): 寝酒は寝つきをよくしても、夜の後半の眠りを浅くし、中途覚醒を増やします。厚生労働省の睡眠ガイドと研究をもとに、忘年会シーズンの飲み方と、寝酒がやめられないときの相談先をまとめました。
 - [Alarm Clock vs Phone: Which Should Wake You Up?](https://wakebuddy.app/blog/alarm-clock-vs-phone/): An honest alarm clock vs phone comparison: what can fail silently, what you can switch off asleep, what pulls you into a screen, and who should switch.
 - [¿Despertador o móvil? Cuál te despierta mejor y cuándo cambiar](https://wakebuddy.app/es/blog/despertador-o-movil/) (Español): Despertador o móvil: qué puede fallarte sin avisar, cuál apagas dormido, cuál te engancha a la pantalla y quién debería sacar el móvil del dormitorio.
 - [目覚まし時計とスマホのアラーム、どっちがいい？　向いている人を比較](https://wakebuddy.app/ja/blog/mezamashidokei-sumaho-docchi/) (日本語): 目覚まし時計とスマホのアラームを、止まるリスク・二度寝・寝る前のスマホの3点で比較。どっちが向いているか、タイプ別の選び方も紹介します。
