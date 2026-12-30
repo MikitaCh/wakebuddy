@@ -32,10 +32,14 @@
 
 ## Blog
 
+- [ADHDで朝起きれないのはなぜ？　寝坊を減らす対策と目覚ましの選び方](https://wakebuddy.app/ja/blog/adhd-asa-okirenai/) (日本語): ADHDの人が朝起きられないのは、体内時計が後ろにずれやすく、睡眠の問題も多いため。意志に頼らない寝坊対策と目覚ましの使い方、医師に相談したいことをまとめました。
+- [ADHD and Can't Wake Up in the Morning? Why It Happens and What Helps](https://wakebuddy.app/blog/adhd-cant-wake-up-in-the-morning/): Can't wake up in the morning with ADHD? A late-running body clock and sleep problems are common. What tends to help, and what to take to your doctor.
+- [ADHS: Morgens nicht aufstehen können? Woran es liegt und was hilft](https://wakebuddy.app/de/blog/adhs-morgens-nicht-aufstehen/) (Deutsch): Mit ADHS morgens nicht aufstehen können ist häufig: Die innere Uhr geht oft nach, Schlafprobleme sind verbreitet. Was hilft und was in die Arztpraxis gehört.
 - [Cómo aguantar despierto en Nochevieja (y la siesta antes de salir)](https://wakebuddy.app/es/blog/como-aguantar-despierto-en-nochevieja/) (Español): Cómo aguantar despierto en Nochevieja: la siesta antes de salir de fiesta, el café a su hora, luz y baile, el alcohol con cabeza y cómo volver a casa.
 - [How to Stay Awake on New Year's Eve (and Still Feel OK on Jan 1)](https://wakebuddy.app/blog/how-to-stay-awake-on-new-years-eve/): How to stay awake on New Year's Eve: nap before the party, time your coffee, keep the lights up, help kids make midnight and get through January 1.
 - [大晦日に夜更かししても初日の出に起きる方法](https://wakebuddy.app/ja/blog/oomisoka-yofukashi-hatsuhinode/) (日本語): 年越しまで起きて初日の出も見たい人へ。2027年元日の日の出時刻（国立天文台）、仮眠のタイミング、カフェインとお酒の注意点、子どもの夜更かし、翌朝の運転についてまとめました。
 - [Silvester wach bleiben: Tipps für Erwachsene und Kinder](https://wakebuddy.app/de/blog/silvester-wach-bleiben/) (Deutsch): Silvester wach bleiben: ab welchem Alter Kinder bis Mitternacht aufbleiben, warum Vorschlafen hilft, was Kaffee und Sekt anrichten und was an Neujahr gilt.
+- [TDAH y dificultad para despertar: por qué pasa y qué suele ayudar](https://wakebuddy.app/es/blog/tdah-dificultad-para-despertar/) (Español): Si tienes TDAH y te cuesta horrores despertarte, no es falta de voluntad: el reloj biológico suele ir retrasado. Qué ayuda y qué consultar con tu médico.
 - [Cómo levantarse temprano para ir al colegio después de Reyes](https://wakebuddy.app/es/blog/como-levantarse-temprano-para-ir-al-colegio/) (Español): Cómo levantarte temprano para ir al colegio tras las vacaciones: adelanta 15 minutos al día, prepáralo todo la noche antes y supera los primeros minutos.
 - [朝起きれない大学生へ　一限に間に合う起き方と冬休み明けの戻し方](https://wakebuddy.app/ja/blog/daigakusei-asa-okirenai/) (日本語): 朝起きれない大学生は、意志よりも体内時計のずれが原因のことが多いもの。冬休み明けに向けて起床時刻を1日15分ずつ戻す方法、一人暮らしの一限対策、高校生が受診を考えたいサインまで。
 - [How to Wake Up for School After Winter Break (and Actually Get Up)](https://wakebuddy.app/blog/how-to-wake-up-for-school/): How to wake up for school after winter break: move your wake-up time back 15 minutes a day, set up the night before, and get through the first five minutes.
