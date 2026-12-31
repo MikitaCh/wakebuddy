@@ -32,6 +32,10 @@
 
 ## Blog
 
+- [An frühes Aufstehen gewöhnen: Geht das, und wie lange dauert es?](https://wakebuddy.app/de/blog/an-fruehes-aufstehen-gewoehnen/) (Deutsch): Ja, an frühes Aufstehen kann man sich gewöhnen: die innere Uhr in Tagen bis Wochen, die Gewohnheit in Wochen bis Monaten. Was gerade im Januar hilft.
+- [¿Cuánto tarda el cuerpo en acostumbrarse a madrugar?](https://wakebuddy.app/es/blog/cuanto-tarda-el-cuerpo-en-acostumbrarse-a-madrugar/) (Español): El reloj interno se adapta en días o pocas semanas; el hábito tarda más: unos 66 días de media en un estudio, con un rango de 18 a 254. Qué esperar en enero.
+- [早起きに慣れるまで何日かかる？体内時計と習慣化の目安](https://wakebuddy.app/ja/blog/hayaoki-nareru-made/) (日本語): 早起きに慣れるまでの目安は、体内時計なら数日〜2週間ほど、習慣になるまでは2か月前後。ただし個人差が大きく、研究では18〜254日でした。最初の3日がつらい理由も解説します。
+- [How Long Does It Take to Get Used to Waking Up Early?](https://wakebuddy.app/blog/how-long-to-get-used-to-waking-up-early/): Your body clock adjusts in days to a few weeks; the habit takes longer, around 66 days on average in one study, with a huge range. A realistic first month.
 - [金縛りの原因は？　起こるしくみと解き方、受診の目安](https://wakebuddy.app/ja/blog/kanashibari/) (日本語): 金縛りは、脳が目覚めたのに体がまだレム睡眠の「脱力」状態にある現象です。日本の大学生の約4割が経験。原因、誰かがいる気配の正体、解き方、ナルコレプシーとの関係をまとめました。
 - [Parálisis del sueño: síntomas, causas, si es peligrosa y qué hacer](https://wakebuddy.app/es/blog/paralisis-del-sueno/) (Español): La parálisis del sueño es despertar sin poder moverte porque el cuerpo sigue en fase REM. Por qué pasa, si es peligrosa y qué hacer durante un episodio.
 - [Schlafparalyse: Ursachen, Symptome und was du tun kannst](https://wakebuddy.app/de/blog/schlafparalyse/) (Deutsch): Bei einer Schlafparalyse ist das Gehirn wach, der Körper noch im REM-Schlaf. Warum das passiert, woher die Gestalt im Zimmer kommt und was in der Lähmung hilft.
